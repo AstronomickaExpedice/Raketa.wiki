@@ -1,1 +1,1 @@
-Welcome to the Raketa wiki!
+# Zde na naší wiki budeme psát letový deník rakety EP-R1.
